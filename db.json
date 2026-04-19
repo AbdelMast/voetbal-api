@@ -1,0 +1,159 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "name": "Real Madrid",
+      "league_id": 1,
+      "country": "Spanje",
+      "stad": "Madrid",
+      "stadion": "Estadio Santiago Bernabéu",
+      "capaciteit": 81044,
+      "titels": 36,
+      "trainer": "Carlo Ancelotti"
+    },
+    {
+      "id": 2,
+      "name": "FC Barcelona",
+      "league_id": 1,
+      "country": "Spanje",
+      "stad": "Barcelona",
+      "stadion": "Spotify Camp Nou",
+      "capaciteit": 99354,
+      "titels": 27,
+      "trainer": "Hansi Flick"
+    },
+    {
+      "id": 3,
+      "name": "Atletico Madrid",
+      "league_id": 1,
+      "country": "Spanje",
+      "stad": "Madrid",
+      "stadion": "Civitas Metropolitano",
+      "capaciteit": 68456,
+      "titels": 11,
+      "trainer": "Diego Simeone"
+    },
+    {
+      "id": 4,
+      "name": "Athletic Club Bilbao",
+      "league_id": 1,
+      "country": "Spanje",
+      "stad": "Bilbao",
+      "stadion": "San Mamés",
+      "capaciteit": 53289,
+      "titels": 8,
+      "trainer": "Ernesto Valverde"
+    },
+    {
+      "id": 5,
+      "name": "Manchester City",
+      "league_id": 2,
+      "country": "Engeland",
+      "stad": "Manchester",
+      "stadion": "Etihad Stadium",
+      "capaciteit": 53400,
+      "titels": 10,
+      "trainer": "Pep Guardiola"
+    },
+    {
+      "id": 6,
+      "name": "Arsenal",
+      "league_id": 2,
+      "country": "Engeland",
+      "stad": "Londen",
+      "stadion": "Emirates Stadium",
+      "capaciteit": 60704,
+      "titels": 13,
+      "trainer": "Mikel Arteta"
+    },
+    {
+      "id": 7,
+      "name": "Liverpool",
+      "league_id": 2,
+      "country": "Engeland",
+      "stad": "Liverpool",
+      "stadion": "Anfield",
+      "capaciteit": 61276,
+      "titels": 20,
+      "trainer": "Arne Slot"
+    },
+    {
+      "id": 8,
+      "name": "Chelsea",
+      "league_id": 2,
+      "country": "Engeland",
+      "stad": "Londen",
+      "stadion": "Stamford Bridge",
+      "capaciteit": 40343,
+      "titels": 6,
+      "trainer": "Enzo Maresca"
+    },
+    {
+      "id": 9,
+      "name": "Paris Saint-Germain",
+      "league_id": 3,
+      "country": "Frankrijk",
+      "stad": "Parijs",
+      "stadion": "Parc des Princes",
+      "capaciteit": 47929,
+      "titels": 12,
+      "trainer": "Luis Enrique"
+    },
+    {
+      "id": 10,
+      "name": "Olympique de Marseille",
+      "league_id": 3,
+      "country": "Frankrijk",
+      "stad": "Marseille",
+      "stadion": "Stade Vélodrome",
+      "capaciteit": 67394,
+      "titels": 9,
+      "trainer": "Roberto De Zerbi"
+    },
+    {
+      "id": 11,
+      "name": "AS Monaco",
+      "league_id": 3,
+      "country": "Monaco",
+      "stad": "Monaco",
+      "stadion": "Stade Louis II",
+      "capaciteit": 18523,
+      "titels": 8,
+      "trainer": "Adi Hütter"
+    },
+    {
+      "id": 12,
+      "name": "Olympique Lyonnais",
+      "league_id": 3,
+      "country": "Frankrijk",
+      "stad": "Lyon",
+      "stadion": "Groupama Stadium",
+      "capaciteit": 59186,
+      "titels": 7,
+      "trainer": "Paulo Fonseca"
+    }
+  ],
+  "leagues": [
+    {
+      "id": 1,
+      "name": "La Liga",
+      "land": "Spanje",
+      "opgericht": 1929,
+      "aantal_clubs": 20
+    },
+    {
+      "id": 2,
+      "name": "Premier League",
+      "land": "Engeland",
+      "opgericht": 1992,
+      "aantal_clubs": 20
+    },
+    {
+      "id": 3,
+      "name": "Ligue 1",
+      "land": "Frankrijk",
+      "opgericht": 1932,
+      "aantal_clubs": 18
+    }
+  ]
+}
